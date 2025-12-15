@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lady Gaga: Voz, Moda y Libertad</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=Open+Sans:wght@400&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --black: #000;
+            --white: #fff;
+            --font-body: 'Montserrat', sans-serif;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--black);
+            color: var(--white);
+            margin: 0;
+            padding: 0;
+            transition: background-color .3s, color .3s;
+        }
+
+        .header-topbar {
+            background-color: #000; 
+            padding: 10px 0;
+            border-bottom: 1px solid var(--white);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            transition: background-color .3s, color .3s;
+        }
+
+        .topbar-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .language-nav ul {
+            list-style: none;
+            display: flex;
+            margin: 0;
+            padding: 0;
+        }
+
+        .language-nav li {
+            margin-left: 15px;
+        }
+
+        .language-nav a {
+            color: var(--white);
+            font-weight: 600;
+            text-transform: uppercase;
+            transition: color .3s;
+        }
+
+        .accessibility-controls button {
+            background-color: var(--black);
+            color: var(--white);
+            border: 1px solid var(--white);
+            padding: 6px 12px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color .3s, color .3s, border-color .3s;
+        }
+
+        nav {
+            background-color: #000;
+            transition: background-color .3s;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 20px 0;
+            margin: 0;
+        }
+
+        nav a {
+            text-transform: uppercase;
+            color: var(--white);
+            font-weight: 700;
+            border-bottom: 2px solid transparent;
+            transition: color .3s, border-color .3s;
+        }
+
+        nav a:hover {
+            border-bottom: 2px solid var(--white);
+        }
+
+        .hero-banner {
+            background-image: url(./BANNER-GAGA.jpg);
+            background-size: cover;
+            background-position: center;
+            min-height: 70vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .hero-banner::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: rgba(0,0,0,0.6);
+        }
+
+        .banner-content {
+            position: relative;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .banner-content h1 {
+            font-size: 48px;
+            text-shadow: 0 0 10px var(--white);
+        }
+
+        .cta-button {
+            margin-top: 20px;
+            padding: 15px 30px;
+            background-color: var(--white);
+            color: var(--black);
+            border-radius: 40px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h2 {
+            font-size: 32px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+            border-bottom: 2px solid var(--white);
+            padding-bottom: 10px;
+            transition: border-color .3s;
+        }
+
+        .high-contrast {
+            background-color: var(--white);
+            color: var(--black);
+        }
+
+        .high-contrast .header-topbar {
+            background-color: #e5e5e5;
+            border-color: var(--black);
+        }
+
+        .high-contrast nav {
+            background-color: #e5e5e5;
+        }
+
+        .high-contrast nav a {
+            color: var(--black);
+        }
+
+        .high-contrast nav a:hover {
+            border-color: var(--black);
+        }
+
+        .high-contrast .language-nav a {
+            color: var(--black);
+        }
+
+        .high-contrast .accessibility-controls button {
+            background-color: var(--white);
+            color: var(--black);
+            border-color: var(--black);
+        }
+
+        .high-contrast h2 {
+            border-color: var(--black);
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="header-topbar">
+    <div class="topbar-content">
+        <div class="language-nav">
+            <ul>
+                <li><a href="/index_pt.html">PT</a></li>
+                <li><a href="/index_en.html">ENG</a></li>
+                <li><a href="/index_esp.html" class="active">ESP</a></li>
+            </ul>
+        </div>
+
+        <div class="accessibility-controls">
+            <button onclick="toggleContrast()">Contraste</button>
+        </div>
+    </div>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#Inicio">Inicio</a></li>
+        <li><a href="#Sobre">Sobre este sitio</a></li>
+        <li><a href="#Musica">Música</a></li>
+        <li><a href="#Moda">Moda</a></li>
+        <li><a href="#Legado">Legado</a></li>
+    </ul>
+</nav>
+
+<section id="Inicio" class="hero-banner">
+    <div class="banner-content">
+        <h1>Lady Gaga</h1>
+        <p>La voz que cambió generaciones.</p>
+        <img src="./BANNER-GAGA.jpg">
+    </div>
+</section>
+
+<section id="Sobre">
+    <h2>Sobre este sitio</h2>
+    <p>Bienvenido(a) a nuestro espacio dedicado a la incomparable Lady Gaga. Exploramos su profunda contribución al avance de los derechos LGBTQIA+, su impacto transformador en la moda y la energía abrumadora de su presentación en Río de Janeiro. Seas fan de largo tiempo o un nuevo admirador, aquí celebramos la unión de música, arte y el mensaje que Gaga representa.</p>
+    <img src="./Lady_Gaga_at_the_White_House_in_2023_(3).jpg" width="100%">
+</section>
+
+<section id="Musica">
+    <h2>Gaga y el activismo</h2>
+    <p>Desde el inicio de su carrera, Lady Gaga ha sido una voz poderosa en defensa de la comunidad LGBTQIA+. Su mensaje de aceptación resuena en cada discurso, canción y gesto. En el Born This Way Ball, no solo cantó sobre amor y libertad, sino que los personificó.
+    Con la Born This Way Foundation, Gaga inspira a millones a promover empatía, salud mental e igualdad. Ella demuestra que el arte puede —y debe— ser un espacio seguro para todos.</p>
+    <img src="./LGBTQIA+GAGA.jpg" width="100%">
+</section>
+
+<section id="Moda">
+    <h2>Moda</h2>
+    <p>Desde un vestido hecho de carne hasta trajes futuristas en la MET Gala, Lady Gaga convierte la moda en un reflejo de su alma artística. Cada look es una narrativa: a veces provocadora, a veces poética, siempre auténtica.
+    Entre telas, performance y actitud, redefine lo que es la belleza, rompiendo barreras y abriendo espacio para la libertad de expresión.
+    Gaga no sigue tendencias: crea universos visuales que inspiran generaciones.</p>
+    <img src="./GAGA-ROUPA-CARNE.webp" width="100%">
+</section>
+
+<section id="Legado">
+    <h2>Legado</h2>
+    <p>Lady Gaga ha superado los límites de la música para convertirse en un ícono cultural. Entre premios, récords y aplausos, su mayor trofeo es el amor de sus fans: los Little Monsters.
+    Desde portadas de revistas hasta los escenarios del mundo, su trayectoria está marcada por valentía, reinvención y empatía. Gaga no solo hace historia: inspira a otros a escribir la suya.</p>
+    <img src="./LEGADO-GAGA.webp" width="100%">
+</section>
+
+<script>
+    function toggleContrast() {
+        document.body.classList.toggle("high-contrast");
+    }
+</script>
+
+</body>
+</html>
+
